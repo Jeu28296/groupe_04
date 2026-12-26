@@ -1,0 +1,139 @@
+Jeu28296
+groupe_04
+Repository navigation
+Code
+Issues
+Pull requests
+Agents
+Actions
+Projects
+Wiki
+Security and quality
+Insights
+Settings
+groupe_04
+/
+Name your file...
+in
+main
+
+Edit
+
+Preview
+Indent mode
+
+Spaces
+Indent size
+
+2
+Line wrap mode
+
+No wrap
+Editing file contents
+229
+230
+231
+232
+233
+234
+235
+236
+237
+238
+239
+240
+241
+242
+243
+244
+245
+246
+247
+248
+249
+250
+251
+252
+253
+254
+255
+256
+257
+258
+259
+260
+261
+262
+263
+264
+265
+266
+267
+268
+269
+270
+271
+272
+273
+274
+275
+276
+277
+278
+279
+280
+281
+        </article>
+        <article class="member-card">
+          <div class="pseudo">Joueur_04B</div>
+          <div class="role">Extractor</div>
+          <p>Toon favori : Vee<br>Fait avancer les machines vite et bien.</p>
+        </article>
+        <article class="member-card">
+          <div class="pseudo">Joueur_04C</div>
+          <div class="role">Support</div>
+          <p>Toon favori : Sprout<br>Soutient l'équipe et garde le rythme.</p>
+        </article>
+        <article class="member-card">
+          <div class="pseudo">Joueur_04D</div>
+          <div class="role">Polyvalent</div>
+          <p>Toon favori : Astro<br>S'adapte selon les étages et les imprévus.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Records</h2>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-val">20+</div>
+          <div class="stat-txt">Meilleur étage atteint</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">04</div>
+          <div class="stat-txt">Joueurs du noyau</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">100%</div>
+          <div class="stat-txt">Esprit d'équipe</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Règles du Groupe 04</h2>
+      <div class="rules">
+        <div class="rule-item">On annonce les infos importantes dès qu'un danger ou un blackout arrive.</div>
+        <div class="rule-item">Chacun respecte son rôle sans foncer n'importe où ni piquer les soins de l'équipe.</div>
+        <div class="rule-item">Pas de rage ni de reproches quand un run tourne mal : on analyse et on relance.</div>
+        <div class="rule-item">Uniquement des pseudos en ligne, jamais d'informations personnelles.</div>
+      </div>
+    </section>
+
+    <footer>
+      GROUPE 04 — Dandy's World • Page HTML/CSS sans publicité
+    </footer>
+  </div>
+</body>
+</html>
+Use Control + Shift + m to toggle the tab key moving focus. Alternatively, use esc then tab to move to the next interactive element on the page.
