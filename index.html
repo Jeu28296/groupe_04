@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GROUPE 04 — Dandy's World</title>
+  <style>
+    :root {
+      --bg: #0d0e15;
+      --surface: #171926;
+      --surface-2: #202336;
+      --yellow: #ffd43b;
+      --violet: #9775fa;
+      --cyan: #3bc9db;
+      --text: #f8f9fa;
+      --muted: #a5a8bd;
+      --border: #2c3049;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 15% 10%, rgba(151, 117, 250, 0.18), transparent 40%),
+        radial-gradient(circle at 85% 20%, rgba(255, 212, 59, 0.14), transparent 40%),
+        var(--bg);
+      color: var(--text);
+      font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+      line-height: 1.6;
+      padding: 28px 18px 50px;
+    }
+
+    .wrap {
+      max-width: 940px;
+      margin: 0 auto;
+    }
+
+    /* Bannière principale */
+    .hero {
+      position: relative;
+      background: linear-gradient(145deg, #1b1e30, #251b3d);
+      border: 2px solid var(--violet);
+      border-radius: 20px;
+      padding: 46px 24px;
+      text-align: center;
+      margin-bottom: 36px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45), 0 0 24px rgba(151, 117, 250, 0.2);
+      overflow: hidden;
+    }
+
+    .tag {
+      display: inline-block;
+      background: var(--yellow);
+      color: #11131c;
+      font-weight: 900;
+      font-size: 0.78rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 6vw, 3.6rem);
+      font-weight: 900;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--text);
+      text-shadow: 0 4px 0 rgba(0, 0, 0, 0.45);
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      color: var(--yellow);
+    }
+
+    .hero p {
+      max-width: 580px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    /* Titres de section */
+    .section {
+      margin-bottom: 36px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.35rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 18px;
+      color: var(--yellow);
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 2px;
+      background: linear-gradient(90deg, var(--border), transparent);
+    }
+
+    /* Grille membres */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .member-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .member-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--cyan);
+      box-shadow: 0 10px 24px rgba(59, 201, 219, 0.14);
+    }
+
+    .pseudo {
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .role {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(151, 117, 250, 0.18);
+      color: #d0bfff;
+      border: 1px solid rgba(151, 117, 250, 0.35);
+      margin-bottom: 10px;
+    }
+
+    .member-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Statistiques */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 16px;
+    }
+
+    .stat {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 16px;
+      text-align: center;
+    }
+
+    .stat-val {
+      font-size: 2.3rem;
+      font-weight: 900;
+      color: var(--cyan);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .stat-txt {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    /* Règles */
+    .rules {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .rule-item {
+      background: var(--surface-2);
+      border-left: 4px solid var(--yellow);
+      padding: 12px 16px;
+      border-radius: 0 10px 10px 0;
+      font-size: 0.96rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="tag">Dandy's World • Escouade Officielle</div>
+      <h1>GROUPE <span>04</span></h1>
+      <p>Coordination propre, esquives millimétrées et runs sans prise de tête. Bienvenue sur la page de la team.</p>
+    </header>
+
+    <section class="section">
+      <h2 class="section-title">Membres</h2>
+      <div class="grid-4">
+        <article class="member-card">
+          <div class="pseudo">Joueur_04A</div>
+          <div class="role">Distractor</div>
+          <p>Toon favori : Pebble<br>Occupe les Twisteds en mouvement.</p>
+        </article>
+        <article class="member-card">
+          <div class="pseudo">Joueur_04B</div>
+          <div class="role">Extractor</div>
+          <p>Toon favori : Vee<br>Fait avancer les machines vite et bien.</p>
+        </article>
+        <article class="member-card">
+          <div class="pseudo">Joueur_04C</div>
+          <div class="role">Support</div>
+          <p>Toon favori : Sprout<br>Soutient l'équipe et garde le rythme.</p>
+        </article>
+        <article class="member-card">
+          <div class="pseudo">Joueur_04D</div>
+          <div class="role">Polyvalent</div>
+          <p>Toon favori : Astro<br>S'adapte selon les étages et les imprévus.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Records</h2>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-val">20+</div>
+          <div class="stat-txt">Meilleur étage atteint</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">04</div>
+          <div class="stat-txt">Joueurs du noyau</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">100%</div>
+          <div class="stat-txt">Esprit d'équipe</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Règles du Groupe 04</h2>
+      <div class="rules">
+        <div class="rule-item">On annonce les infos importantes dès qu'un danger ou un blackout arrive.</div>
+        <div class="rule-item">Chacun respecte son rôle sans foncer n'importe où ni piquer les soins de l'équipe.</div>
+        <div class="rule-item">Pas de rage ni de reproches quand un run tourne mal : on analyse et on relance.</div>
+        <div class="rule-item">Uniquement des pseudos en ligne, jamais d'informations personnelles.</div>
+      </div>
+    </section>
+
+    <footer>
+      GROUPE 04 — Dandy's World • Page HTML/CSS sans publicité
+    </footer>
+  </div>
+</body>
+</html>
